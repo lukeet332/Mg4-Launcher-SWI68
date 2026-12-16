@@ -1,0 +1,14 @@
+--------- beginning of main
+--------- beginning of system
+12-16 13:49:46.964 I/MG4L    ( 6364): tendina.stato = aperta (trascinata)
+12-16 13:49:48.663 I/MG4L    ( 6364): tendina.sistema = apertura: comparso StatusBar per più di 759 ms (ancora visibile) (comparso dopo 996 ms) → schermo intero del launcher rimesso
+12-16 13:49:57.550 I/MG4L    ( 6364): tendina.stato = chiusa (scorrimento verso l'alto)
+12-16 13:49:58.210 I/MG4L    ( 6364): tendina.sistema = chiusura: nessun pannello di sistema rimasto
+12-16 13:49:59.873 I/MG4L    ( 6364): tendina.stato = aperta (trascinata)
+12-16 13:50:01.198 I/MG4L    ( 6364): tendina.sistema = apertura: comparso StatusBar per più di 863 ms (ancora visibile) (comparso dopo 924 ms) → schermo intero del launcher rimesso
+12-16 13:50:02.899 I/MG4L    ( 6364): tendina.stato = chiusa (scorrimento verso l'alto)
+12-16 13:50:03.780 I/MG4L    ( 6364): tendina.sistema = chiusura: nessun pannello di sistema rimasto
+12-16 13:50:06.197 I/MG4L    ( 6364): tendina.gesto = non aperta: trascinata poco (5% della tendina, -330 px/s)
+12-16 13:50:06.201 I/MG4L    ( 6364): tendina.stato = chiusa (trascinata poco)
+12-16 13:50:06.648 I/MG4L    ( 6364): tendina.sistema = apertura: comparso StatusBar per più di 502 ms (ancora visibile) (comparso dopo 1158 ms) → schermo intero del launcher rimesso
+12-16 13:50:07.460 I/MG4L    ( 6364): tendina.sistema = chiusura: rimasti StatusBar → schermo intero del launcher rimesso · dopo 300 ms: ancora StatusBar

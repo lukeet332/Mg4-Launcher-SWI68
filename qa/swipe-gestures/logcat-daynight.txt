@@ -1,0 +1,33 @@
+--------- beginning of main
+--------- beginning of system
+12-16 13:50:55.261 I/MG4L    ( 6364): tendina.gesto = usato: tendina del launcher aperta
+12-16 13:50:55.530 I/MG4L    ( 6364): tendina.stato = aperta (trascinata)
+12-16 13:50:57.441 I/MG4L    ( 6364): tendina.sistema = apertura: comparso StatusBar per più di 1127 ms (ancora visibile) (comparso dopo 834 ms) → schermo intero del launcher rimesso
+12-16 13:51:02.368 I/MG4L    ( 6364): tendina.riquadro = tema notte: auto → notte
+12-16 13:51:02.392 I/MG4L    ( 6364): tendina.stato = chiusa (tema cambiato)
+12-16 13:51:02.400 I/MG4L    ( 6364): tema.sistema = già notte · controllato alle 13:51:02 · tendina notte
+12-16 13:51:03.386 I/MG4L    ( 6364): tendina.sistema = chiusura: nessun pannello di sistema rimasto
+12-16 13:51:05.405 I/MG4L    ( 6364): tema.sistema = già notte · controllato alle 13:51:02 · tendina notte · applicato davvero: notte
+12-16 13:51:06.395 I/MG4L    ( 6364): tendina.stato = aperta (trascinata)
+12-16 13:51:07.758 I/MG4L    ( 6364): tendina.sistema = apertura: comparso StatusBar per più di 818 ms (ancora visibile) (comparso dopo 894 ms) → schermo intero del launcher rimesso
+12-16 13:51:08.002 I/MG4L    ( 6364): tema.stato = scelta manuale Notte (ha la precedenza) · automatico: fonte sole -18° · fari non leggibili · sensore di luce 0 lux (non usato: non ha mai misurato la luce del giorno) · ultimo cambio uiMode 16/12 13:16 (0 h di accensione da allora) · uiMode notte · UiModeManager notte · NIGHT_MODE non c'è · fari non leggibili · alba 15:25 · tramonto 00:50 · sole a -18° (posizione) · applicato notte · ultimo cambio 16/12 13:46:03 (avvio) · cambi 0 · cambi dei fari 0
+12-16 13:51:13.278 I/MG4L    ( 6364): tema.ripreso = tema dalla tendina
+12-16 13:51:13.304 I/MG4L    ( 6364): tema.scelta = scelta Giorno · applicato giorno · ricostruito 16/12 13:51:13
+12-16 13:51:14.127 I/MG4L    ( 6364): tema.sistema = scritto giorno · alle 13:51:13 · esito ok · tendina giorno
+12-16 13:51:16.533 I/MG4L    ( 6364): tendina.riquadro = tema notte: notte → giorno
+12-16 13:51:16.567 I/MG4L    ( 6364): tendina.stato = chiusa (tema cambiato)
+12-16 13:51:17.216 I/MG4L    ( 6364): tema.sistema = scritto giorno · alle 13:51:13 · esito ok · tendina giorno · applicato davvero: notte (DIVERSO da quello scritto)
+12-16 13:51:18.242 I/MG4L    ( 6364): tema.stato = scelta manuale Giorno (ha la precedenza) · automatico: fonte sole -18° · fari non leggibili · sensore di luce 0 lux (non usato: non ha mai misurato la luce del giorno) · ultimo cambio uiMode 16/12 13:16 (0 h di accensione da allora) · uiMode notte · UiModeManager giorno · NIGHT_MODE non c'è · fari non leggibili · alba 15:25 · tramonto 00:50 · sole a -18° (posizione) · applicato notte · ultimo cambio 16/12 13:46:03 (avvio) · cambi 0 · cambi dei fari 0
+12-16 13:51:19.826 I/MG4L    ( 6364): tema.stato = scelta manuale Giorno (ha la precedenza) · automatico: fonte sole -18° · fari non leggibili · sensore di luce 0 lux (non usato: non ha mai misurato la luce del giorno) · ultimo cambio uiMode 16/12 13:51 (0 h di accensione da allora) · uiMode giorno · UiModeManager giorno · NIGHT_MODE non c'è · fari non leggibili · alba 15:25 · tramonto 00:50 · sole a -18° (posizione) · applicato notte · ultimo cambio 16/12 13:46:03 (avvio) · cambi 0 · cambi dei fari 0
+12-16 13:51:20.977 I/MG4L    ( 6364): tendina.sistema = chiusura: nessun pannello di sistema rimasto
+12-16 13:51:24.728 I/MG4L    ( 6364): tendina.stato = aperta (trascinata)
+12-16 13:51:26.521 I/MG4L    ( 6364): tendina.sistema = apertura: comparso StatusBar per più di 544 ms (ancora visibile) (comparso dopo 1304 ms) → schermo intero del launcher rimesso
+12-16 13:51:32.054 I/MG4L    ( 6364): tendina.stato = chiusa (scorrimento verso l'alto)
+12-16 13:51:32.734 I/MG4L    ( 6364): tendina.sistema = chiusura: nessun pannello di sistema rimasto
+12-16 13:51:34.253 I/MG4L    ( 6364): tendina.stato = aperta (trascinata)
+12-16 13:51:35.991 I/MG4L    ( 6364): tendina.sistema = apertura: comparso StatusBar per più di 921 ms (ancora visibile) (comparso dopo 847 ms) → schermo intero del launcher rimesso
+12-16 13:51:41.807 I/MG4L    ( 6364): tema.scelta = automatico · applicato notte · ricostruito 16/12 13:51:41
+12-16 13:51:42.551 I/MG4L    ( 6364): tema.sistema = scritto notte · alle 13:51:41 · esito ok · tendina auto
+12-16 13:51:44.985 I/MG4L    ( 6364): tendina.riquadro = tema notte: giorno → auto
+12-16 13:51:44.987 I/MG4L    ( 6364): tendina.stato = chiusa (tema cambiato)
+12-16 13:51:45.764 I/MG4L    ( 6364): tema.sistema = scritto notte · alle 13:51:41 · esito ok · tendina auto · applicato davvero: giorno (DIVERSO da quello scritto)

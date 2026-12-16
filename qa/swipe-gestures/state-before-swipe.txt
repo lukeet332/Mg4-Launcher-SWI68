@@ -1,0 +1,13 @@
+== 2026-12-16T13:11:47Z
+List of devices attached
+emulator-5554	device
+
+1
+wm_size=Physical size: 1920x1080
+wm_density=Physical density: 160
+a11y_enabled=0
+a11y_services=null
+show_touches=null
+resumed=    mResumedActivity: ActivityRecord{d523d1d u0 com.android.launcher3/.Launcher t4}
+pkg_path=
+pkg_ver=
